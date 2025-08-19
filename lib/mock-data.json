@@ -1,0 +1,198 @@
+{
+  "prayerTimes": {
+    "location": "Paris, France",
+    "date": "2024-01-15",
+    "times": {
+      "fajr": "06:45",
+      "sunrise": "08:32",
+      "dhuhr": "13:15",
+      "asr": "15:30",
+      "maghrib": "17:45",
+      "isha": "19:15"
+    }
+  },
+  "donations": [
+    {
+      "id": 1,
+      "title": "Construction Nouvelle Mosquée",
+      "description": "Aidez-nous à construire une nouvelle mosquée pour notre communauté grandissante.",
+      "goal": 150000,
+      "raised": 87500,
+      "donors": 234,
+      "image": "/placeholder.svg?height=200&width=400",
+      "urgent": true
+    },
+    {
+      "id": 2,
+      "title": "Aide Alimentaire Ramadan",
+      "description": "Distribution de colis alimentaires pour les familles dans le besoin pendant le Ramadan.",
+      "goal": 25000,
+      "raised": 18750,
+      "donors": 156,
+      "image": "/placeholder.svg?height=200&width=400",
+      "urgent": false
+    },
+    {
+      "id": 3,
+      "title": "École Coranique",
+      "description": "Financement des cours et matériel pédagogique pour l'école coranique.",
+      "goal": 50000,
+      "raised": 32100,
+      "donors": 89,
+      "image": "/placeholder.svg?height=200&width=400",
+      "urgent": false
+    }
+  ],
+  "mosques": [
+    {
+      "id": 1,
+      "name": "Grande Mosquée de Paris",
+      "address": "2bis Place du Puits de l'Ermite, 75005 Paris",
+      "distance": "2.3 km",
+      "imam": "Imam Mohammed Al-Rashid",
+      "services": ["Prières quotidiennes", "Cours d'arabe", "Mariage", "École coranique"],
+      "coordinates": { "lat": 48.8426, "lng": 2.3553 },
+      "image": "/placeholder.svg?height=200&width=300",
+      "phone": "+33 1 45 35 97 33"
+    },
+    {
+      "id": 2,
+      "name": "Mosquée Omar Ibn Al-Khattab",
+      "address": "20 Rue Jean-Pierre Timbaud, 75011 Paris",
+      "distance": "4.1 km",
+      "imam": "Imam Abdullah Hassan",
+      "services": ["Prières quotidiennes", "Cours de Coran", "Conseil matrimonial"],
+      "coordinates": { "lat": 48.8631, "lng": 2.3708 },
+      "image": "/placeholder.svg?height=200&width=300",
+      "phone": "+33 1 43 55 18 80"
+    },
+    {
+      "id": 3,
+      "name": "Centre Islamique de Belleville",
+      "address": "15 Rue de la Villette, 75019 Paris",
+      "distance": "6.8 km",
+      "imam": "Imam Youssef Benali",
+      "services": ["Prières quotidiennes", "Cours d'arabe", "Activités jeunesse", "Bibliothèque"],
+      "coordinates": { "lat": 48.8738, "lng": 2.3774 },
+      "image": "/placeholder.svg?height=200&width=300",
+      "phone": "+33 1 42 08 17 89"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "Apprentissage du Coran - Niveau Débutant",
+      "instructor": "Cheikh Ahmed Al-Mahmoud",
+      "category": "Coran",
+      "duration": "12 semaines",
+      "students": 45,
+      "rating": 4.8,
+      "description": "Cours d'initiation à la lecture et mémorisation du Saint Coran pour débutants.",
+      "image": "/placeholder.svg?height=200&width=300",
+      "price": "Gratuit",
+      "schedule": "Mardi et Jeudi 19h-20h30"
+    },
+    {
+      "id": 2,
+      "title": "Hadith et Sunnah du Prophète",
+      "instructor": "Dr. Fatima Zahra",
+      "category": "Hadith",
+      "duration": "8 semaines",
+      "students": 32,
+      "rating": 4.9,
+      "description": "Étude approfondie des hadiths authentiques et de la Sunnah prophétique.",
+      "image": "/placeholder.svg?height=200&width=300",
+      "price": "50€",
+      "schedule": "Samedi 14h-16h"
+    },
+    {
+      "id": 3,
+      "title": "Fiqh - Jurisprudence Islamique",
+      "instructor": "Imam Mohammed Benali",
+      "category": "Fiqh",
+      "duration": "16 semaines",
+      "students": 28,
+      "rating": 4.7,
+      "description": "Cours complet sur les règles de jurisprudence islamique dans la vie quotidienne.",
+      "image": "/placeholder.svg?height=200&width=300",
+      "price": "80€",
+      "schedule": "Dimanche 10h-12h"
+    }
+  ],
+  "sermons": [
+    {
+      "id": 1,
+      "title": "La Patience dans l'Épreuve",
+      "imam": "Imam Mohammed Al-Rashid",
+      "mosque": "Grande Mosquée de Paris",
+      "date": "2024-01-12",
+      "duration": "35 min",
+      "views": 1250,
+      "category": "Spiritualité",
+      "description": "Sermon sur l'importance de la patience et de la persévérance face aux difficultés de la vie.",
+      "audioUrl": "/placeholder-audio.mp3",
+      "videoUrl": "/placeholder-video.mp4",
+      "transcript": true
+    },
+    {
+      "id": 2,
+      "title": "Les Droits des Parents en Islam",
+      "imam": "Dr. Fatima Zahra",
+      "mosque": "Centre Islamique de Belleville",
+      "date": "2024-01-10",
+      "duration": "42 min",
+      "views": 890,
+      "category": "Famille",
+      "description": "Khutba sur l'importance du respect et de l'obéissance envers les parents selon les enseignements islamiques.",
+      "audioUrl": "/placeholder-audio.mp3",
+      "videoUrl": "/placeholder-video.mp4",
+      "transcript": true
+    },
+    {
+      "id": 3,
+      "title": "La Zakat et la Solidarité",
+      "imam": "Imam Abdullah Hassan",
+      "mosque": "Mosquée Omar Ibn Al-Khattab",
+      "date": "2024-01-08",
+      "duration": "38 min",
+      "views": 1100,
+      "category": "Économie",
+      "description": "Sermon sur l'obligation de la Zakat et son rôle dans la solidarité communautaire.",
+      "audioUrl": "/placeholder-audio.mp3",
+      "videoUrl": "/placeholder-video.mp4",
+      "transcript": true
+    }
+  ],
+  "user": {
+    "id": 1,
+    "name": "Ahmed Benali",
+    "email": "ahmed.benali@email.com",
+    "joinDate": "2023-06-15",
+    "donations": [
+      {
+        "id": 1,
+        "campaign": "Construction Nouvelle Mosquée",
+        "amount": 250,
+        "date": "2024-01-10",
+        "receipt": "receipt-001.pdf"
+      },
+      {
+        "id": 2,
+        "campaign": "Aide Alimentaire Ramadan",
+        "amount": 100,
+        "date": "2024-01-05",
+        "receipt": "receipt-002.pdf"
+      }
+    ],
+    "favorites": {
+      "mosques": [1, 3],
+      "courses": [1, 2],
+      "imams": ["Imam Mohammed Al-Rashid", "Dr. Fatima Zahra"]
+    },
+    "preferences": {
+      "prayerNotifications": true,
+      "calculationMethod": "Umm al-Qura",
+      "language": "fr"
+    }
+  }
+}
